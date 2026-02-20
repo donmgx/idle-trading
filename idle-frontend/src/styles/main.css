@@ -1,0 +1,29 @@
+/* src/styles/main.css */
+body {
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* 统一卡片样式 */
+.el-card {
+    border-radius: 8px !important;
+    overflow: hidden;
+    transition: all 0.3s;
+}
+.el-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* 统一价格颜色 */
+.price {
+    color: #ff5000;
+    font-family: Verdana, sans-serif;
+}
+
+/* 链接样式 */
+a {
+    text-decoration: none;
+    color: inherit;
+}

@@ -1,0 +1,26 @@
+# ================= 前端忽略 =================
+**/node_modules/
+**/dist/
+.DS_Store
+
+# ================= 后端 (Java) 忽略 =================
+# 忽略编译打包后的文件
+**/target/
+**/*.jar
+**/*.war
+**/*.class
+
+# 忽略 IDEA 的本地配置文件
+**/.idea/
+**/*.iml
+**/*.log
+.idea/
+logs/
+
+# 忽略本地配置文件
+**/application-local.yaml
+**/application-dev.yaml
+**/application.yaml
+
+**/idle.jks
+**/bootstrap.yaml

@@ -1,0 +1,52 @@
+version: '3.8'
+
+services:
+  # ================= 后端微服务 =================
+  # 使用 host 模式，容器直接共用宿主机 IP (192.168.159.101)
+  # 这样 Java 代码里访问 192.168.159.101 就像访问自己一样通畅
+
+  idle-gateway:
+    build: ./idle-gateway
+    container_name: idle-gateway
+    network_mode: "host"
+    environment:
+      - NACOS_ADDR=192.168.159.101:8848
+      - TZ=Asia/Shanghai
+
+  user-service:
+    build: ./user-service
+    container_name: user-service
+    network_mode: "host"
+    environment:
+      - NACOS_ADDR=192.168.159.101:8848
+      - TZ=Asia/Shanghai
+
+  item-service:
+    build: ./item-service
+    container_name: item-service
+    network_mode: "host"
+    environment:
+      - NACOS_ADDR=192.168.159.101:8848
+      - TZ=Asia/Shanghai
+
+  trade-service:
+    build: ./trade-service
+    container_name: trade-service
+    network_mode: "host"
+    environment:
+      - NACOS_ADDR=192.168.159.101:8848
+      - TZ=Asia/Shanghai
+
+  pay-service:
+    build: ./pay-service
+    container_name: pay-service
+    network_mode: "host"
+    environment:
+      - NACOS_ADDR=192.168.159.101:8848
+      - TZ=Asia/Shanghai
+
+  # ================= 前端 =================
+  idle-frontend:
+    build: ./idle-frontend
+    container_name: idle-frontend
+    network_mode: "host" # 直接占用宿主机的 80 端口

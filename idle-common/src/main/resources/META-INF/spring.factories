@@ -1,0 +1,5 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+  com.idle.common.config.MyBatisConfig,\
+  com.idle.common.config.MvcConfig,\
+  com.idle.common.config.MqConfig,\
+  com.idle.common.config.JsonConfig
